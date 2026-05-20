@@ -1,5 +1,8 @@
 # HealthxImport
 
+> 🚧 **Under active development — App Store release coming soon.**
+> Star or watch this repo to be notified when it drops.
+
 **Free, private, unlimited Fitbit → Apple Health importer for iOS.**
 
 Import your complete Fitbit history — steps, heart rate, sleep, workouts, weight, SpO2, HRV, and more — directly into Apple Health. No subscription. No server. Your data never leaves your device.
